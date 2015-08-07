@@ -1,0 +1,10 @@
+- pods
+  - 1 or more containers in pod
+  - 0 or more volumes
+    - volumes can be private to a container
+    - or shared across containers in a pod
+- kubelet
+  - kubernetes' node agent
+  - restart failed containers
+- replication controllers
+  - restart failed machine or pods
