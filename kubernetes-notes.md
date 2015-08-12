@@ -33,9 +33,14 @@
 
 - service
   - a set of pods that forms a service
-  - defined using label selector
+  - internal service defined using label selector
   - DNS cluster add-on
   - assign each service a DNS name
+  - can define external services
+
+- volumes
+  - host path
+  - aws ebs
 
 - namespace
   - teamDental vs teamXXX?
